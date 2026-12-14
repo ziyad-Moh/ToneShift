@@ -1,0 +1,28 @@
+{
+  "application_name": "ToneShift",
+  "application_version": "1.0.0",
+  "system_version": "V10",
+  "multi_turn_version": "V3",
+  "detector_version": "V4",
+  "revision_version": "V6",
+  "generation_version": "V5",
+  "base_model": "Qwen/Qwen3-4B",
+  "fine_tuning": "QLoRA",
+  "quantization": "NF4",
+  "supported_languages": [
+    "Arabic",
+    "English"
+  ],
+  "backend": "FastAPI",
+  "frontend": "Streamlit",
+  "host": "127.0.0.1",
+  "default_api_port": 8000,
+  "default_frontend_port": 8501,
+  "maximum_input_length": 5000,
+  "request_timeout_seconds": 900,
+  "explicit_confirmation_required": true,
+  "human_review_required": true,
+  "automatic_email_sending": false,
+  "persistent_conversation_storage": false,
+  "production_ready": false
+}

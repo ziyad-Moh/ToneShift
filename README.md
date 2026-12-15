@@ -106,7 +106,7 @@ Launch the application:
 See README_LOCAL.md for additional instructions.
 
 Standalone inference was verified in a fresh Kaggle process.
-Physical local-machine execution remains pending.
+Verified locally on a MacBook Air M4 (Apple MPS).
 
 ## Repository Structure
 
